@@ -1,0 +1,12 @@
+# dsh-proxy-control bundle layer.
+# Default to direct so the harness does not depend on a local proxy being alive.
+# The settings panel edits these volatile fields; DSH persists edits in the
+# profile's own cordis.patch.yml as an override of this row.
+- insert:
+    - id: proxy-control
+      name: dsh-proxy-control
+      config:
+        mode: direct
+        proxyUrl: "http://127.0.0.1:7877"
+        noProxy: ""
+        autoFallback: true
